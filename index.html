@@ -1,331 +1,60 @@
-
 <!DOCTYPE html>
-<html lang="en" data-root="">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marilyn Monroe Microsite | Designer &amp; Developer Summary</title>
 
-    <title>Marilyn Monroe | A Life in Film & Beyond</title>
 
-    <link rel="stylesheet" href="css/styles.css">
-    <script src="js/site.js" defer></script>
+       
 </head>
 
-<body id="top">
+<body>
 
-    <div id="site-header"></div>
+    <header>
+        <div class="header-inner">
+            <p class="label">Designer &amp; Developer Summary</p>
+            <h1>Marilyn Monroe Microsite</h1>
+            <p class="date">December 2, 2026</p>
+        </div>
+    </header>
 
     <main>
 
-        <!-- HERO SECTION -->
+        <p>
+            For this project, I designed and developed a six-page microsite about Marilyn Monroe. The site has a homepage, four topic pages (Her Life, Hollywood Career, Public Image and Legacy) and a search page. My goal was to look past the famous image everyone recognises and tell the story of the person behind it. In this summary, I explain how I approached the topic, how I worked with my creative director, how I designed and built the site, and where AI fit into my process.        </p>
 
-        <section class="hero">
+        <p>
+            Before this project, I knew who Marilyn Monroe was, but not much beyond that. Like most people, I recognised her face and knew she was a Hollywood icon, but I didn't know the details of her life. To learn more, I read Wikipedia articles about her life and career and used the resources my creative director gave me. My research showed a clear gap between her glamorous public image and her real experiences. She grew up in foster homes, worked hard to be taken seriously as an actress, and struggled under the pressure of fame. That gap became the central idea of my site. The homepage opens with the icon everyone knows, then moves to a section called "Behind the Icon" and a box called "Beyond the Image." The four interior pages follow her story from her personal life, to her career, to her public image and, finally, to her legacy.
+        </p>
 
-            <div class="hero-inner">
+        <p>
+            I had a lot of creative freedom at the start of the project. My creative director set the colour palette and some small design details, and I built the rest of the site around them. I treated those choices as fixed rules and turned the colours into CSS variables, so the same deep red, cream and beige appear consistently on every page. Everything else, including the page structure, the layouts and the features, was mine to decide. Throughout the project my creative director gave me good feedback, usually small, specific tweaks. Whenever I had questions about a note, they answered respectfully and clearly, which helped me understand the intention behind each change instead of just following instructions. Because my styles were organised in one shared stylesheet, I could usually make each change in one place and see it update across the whole site.
+        </p>
 
-                <div class="hero-content">
+        <p>
+            The visual design aims for the feel of classic 1950s Hollywood while staying clean and easy to read. The deep red recalls red lipstick and vintage movie posters, and the creams and beiges add warmth. I used Georgia, a serif font, with large italic headings to give the site an editorial, film-magazine feel. I also turned every photo black and white with CSS, which gives images from different sources one consistent, timeless look. The homepage opens with her name in huge red type, while her portrait fades in softly from the right. Below that, a two-column layout pairs her story and a timeline of her life with cards linking to each topic page. The interior pages share one template, with the article on the left and a sticky "On This Page" sidebar on the right. A red navigation bar with dropdown menus stays at the top of the screen, so any page is always one click away.        </p>
 
-                    <h1>Marilyn<br>Monroe</h1>
+        <p>
+            I built the site in stages. First, I organised my research into four topics and set up a clear folder structure, with separate folders for CSS, JavaScript, images and pages. Next, I wrote the HTML, building the homepage first, then one interior page that I used as a template for the other three. I used semantic tags such as main, section, article and aside, and added alt text to every image to make the site more accessible. The header, navigation and footer appear on every page, so I moved them into one shared JavaScript file instead of copying the same code six times. I then styled the site with CSS, using Flexbox and Grid for the layouts. I also added media queries, so the site adapts to tablets and phones by stacking columns, resizing text and moving the hero photo above the text on small screens. Finally, I added the search bar, made my creative director's tweaks and tested every page by resizing the browser window. I wrote all of my code in VS Code and previewed it in the browser.
+        </p>
 
-                    <p class="hero-subtitle">
-                        Actress, Model, and Cultural Icon
-                    </p>
+        <p>
+            I used AI as a guide and coding partner throughout the project. JavaScript was the least familiar part of the work for me, so AI helped me write the search bar and the shared JavaScript file that controls the header, footer and dropdown menus on every page. AI was also helpful whenever I was confused about how to complete a next step, or was struggling with a design decision. It explained my options so I could choose a direction and make the change myself. Near the end of the project, I used AI to review my CSS. Over time, my stylesheet had collected duplicate rules, because I often added new versions of a rule instead of editing the old one. During that review, I also learned that a leftover rule at the bottom of the file had been overriding my phone layout. AI also helped me understand why my hero photo and article photos kept changing size and cropping as the window got wider, and how to fix it. One thing I learned is that AI works best when I describe a problem clearly. When it misunderstood what I wanted, I had to explain the problem again and check every change in the browser myself.
+        </p>
 
-                    <a href="#introduction" class="text-button">
-                        Explore Her Story &rarr;
-                    </a>
+        <p>
+            The biggest challenges were keeping my CSS organized and getting the photos to behave consistently at different screen sizes. Solving them taught me how the cascade works, why a fixed size behaves differently from a percentage, and why it helps to keep related rules together. I'm proud that the final site has a clear concept, a consistent look across all six pages, a layout that works on desktop, tablet and phone, and code that is clean enough for me to explain line by line.        </p>
 
-                </div>
-
-            </div>
-
-            <div class="hero-image">
-                 <img
-                        src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Monroe_1953_publicity.jpg"
-                        alt="Black and white publicity portrait of Marilyn Monroe">
-            </div>
-
-        </section>
-
-
-
-        <!-- TWO COLUMN LAYOUT -->
-
-        <div class="main-container">
-
-            <!-- LEFT COLUMN -->
-
-            <div class="left-column">
-
-                <!-- INTRODUCTION -->
-
-                <section class="introduction"
-                         id="introduction">
-
-                    <h2>Behind the Icon</h2>
-
-                    <p>
-                        Marilyn Monroe was one of the most
-                        recognizable and influential figures
-                        of the 20th century. A gifted actress
-                        and model, she captivated audiences
-                        with her beauty, charm, and screen
-                        presence while also facing personal
-                        challenges away from the spotlight.
-                    </p>
-
-                    <p>
-                        Beyond her glamorous Hollywood image,
-                        Monroe was an ambitious performer
-                        whose life reflected both the
-                        opportunities and pressures of fame.
-                    </p>
-
-                </section>
-
-
-                <!-- BLACK TIMELINE -->
-
-                <section class="timeline box-section"
-                         id="timeline">
-
-                    <h2>A Life in Focus</h2>
-
-                    <div class="timeline-list">
-
-                        <div class="timeline-item">
-                            <span class="year">1926</span>
-                            <p>
-                                Born Norma Jeane Mortenson
-                                in Los Angeles, California.
-                            </p>
-                        </div>
-
-                        <div class="timeline-item">
-                            <span class="year">1940s</span>
-                            <p>
-                                Begins modeling and taking
-                                early film roles.
-                            </p>
-                        </div>
-
-                        <div class="timeline-item">
-                            <span class="year">1950s</span>
-                            <p>
-                                Becomes one of Hollywood's
-                                most recognizable stars.
-                            </p>
-                        </div>
-
-                        <div class="timeline-item">
-                            <span class="year">1962</span>
-                            <p>
-                                Dies at age 36, leaving
-                                a lasting cultural legacy.
-                            </p>
-                        </div>
-
-                    </div>
-
-                </section>
-
-
-                <!-- SECOND INFORMATION BOX -->
-
-                <section class="themes box-section"
-                         id="themes">
-
-                    <h2>Beyond the Image</h2>
-
-                    <p>
-                        Marilyn Monroe's story reveals
-                        more than the glamorous image
-                        presented to the public.
-                    </p>
-
-                    <div class="theme-links">
-
-                        <a href="pages/public-image.html">
-                            Beauty &amp; Public Image
-                            <span>&rarr;</span>
-                        </a>
-
-                        <a href="pages/her-life.html#challenges">
-                            Life Behind the Spotlight
-                            <span>&rarr;</span>
-                        </a>
-
-                        <a href="pages/legacy.html">
-                            Cultural Influence
-                            <span>&rarr;</span>
-                        </a>
-
-                    </div>
-
-                </section>
-
-            </div>
-
-
-            <!-- RIGHT COLUMN -->
-
-            <section class="right-column">
-
-                <h2>Explore Her Story</h2>
-
-                <div class="story-cards">
-
-                    <!-- HER LIFE -->
-
-                    <article class="content-card">
-
-                        <img class="card-image"
-                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Norma-Jean.jpg"
-                            alt="Young Norma Jeane"
-                            loading="lazy">
-
-                        <div class="card-content">
-
-                            <h3>Her Life</h3>
-
-                            <p>
-                                Explore her childhood,
-                                relationships, and personal
-                                experiences beyond the spotlight.
-                            </p>
-
-                            <a href="pages/her-life.html">
-                                Learn More &rarr;
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- HOLLYWOOD CAREER -->
-
-                   <article class="content-card career-card">
-
-                        <img class="card-image"
-                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Marilyn_Monroe_at_a_party,_1955.jpg"
-                            alt="Marilyn Monroe at a public event in 1955"
-                            loading="lazy">
-
-                        <div class="card-content">
-
-                            <h3>Hollywood Career</h3>
-
-                            <p>
-                                Follow her rise from a young model
-                                to one of Hollywood's most
-                                celebrated actresses.
-                            </p>
-
-                            <a href="pages/career.html">
-                                Learn More &rarr;
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PUBLIC IMAGE -->
-
-                    <article class="content-card">
-
-                        <img class="card-image"
-                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Monroe_1953_publicity.jpg"
-                            alt="1953 studio publicity portrait of Marilyn Monroe"
-                            loading="lazy">
-
-                        <div class="card-content">
-
-                            <h3>Public Image</h3>
-
-                            <p>
-                                Discover how her image,
-                                style, and femininity
-                                shaped her cultural identity.
-                            </p>
-
-                            <a href="pages/public-image.html">
-                                Learn More &rarr;
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- LEGACY -->
-
-                    <article class="content-card legacy-card">
-
-                        <img class="card-image"
-                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Monroe_in_a_publicity_shot_for_Gentlemen_Prefer_Blondes.jpg"
-                            alt="Publicity portrait of Marilyn Monroe"
-                            loading="lazy">
-
-                        <div class="card-content">
-
-                            <h3>Legacy</h3>
-
-                            <p>
-                                Explore her lasting influence
-                                on film, fashion, femininity,
-                                and popular culture.
-                            </p>
-
-                            <a href="pages/legacy.html">
-                                Learn More &rarr;
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </section>
-
-        </div>
-
-
-        <!-- FEATURED FILMS -->
-
-        <section class="films-section" id="films">
-
-            <div class="films-content">
-
-                <p class="section-label">
-                    THE HOLLYWOOD YEARS
-                </p>
-
-                <h2>Marilyn on Screen</h2>
-
-                <p>
-                    Marilyn Monroe appeared in some of
-                    Hollywood's most memorable films,
-                    including <em>Gentlemen Prefer Blondes</em>,
-                    <em>The Seven Year Itch</em>, and
-                    <em>Some Like It Hot</em>.
-                </p>
-
-                <a href="pages/career.html#films"
-                   class="text-button">
-                    Explore Her Filmography &rarr;
-                </a>
-
-            </div>
-
-        </section>
+        <p>
+            I also acted as a creative director on this project. In that role, I mostly wanted to see what my designer would produce first, then give critique where it was needed. Being on both sides showed me how valuable it is to give a designer room to explore, and to make feedback specific and respectful. This is the same approach my own creative director took with me. 
+        </p>
 
     </main>
 
-    <div id="site-footer"></div>
+    <footer>
+        Marilyn Monroe Microsite &middot; Designer &amp; Developer Summary
+    </footer>
 
 </body>
 </html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marilyn Monroe Microsite | Designer &amp; Developer Summary</title>
+
+
+       
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <p class="label">Designer &amp; Developer Summary</p>
+            <h1>Marilyn Monroe Microsite</h1>
+            <p class="date">December 2, 2026</p>
+        </div>
+    </header>
+
+    <main>
+
+        <p>
+            For this project, I designed and developed a six-page microsite about Marilyn Monroe. The site has a homepage, four topic pages (Her Life, Hollywood Career, Public Image and Legacy) and a search page. My goal was to look past the famous image everyone recognises and tell the story of the person behind it. In this summary, I explain how I approached the topic, how I worked with my creative director, how I designed and built the site, and where AI fit into my process.        </p>
+
+        <p>
+            Before this project, I knew who Marilyn Monroe was, but not much beyond that. Like most people, I recognised her face and knew she was a Hollywood icon, but I didn't know the details of her life. To learn more, I read Wikipedia articles about her life and career and used the resources my creative director gave me. My research showed a clear gap between her glamorous public image and her real experiences. She grew up in foster homes, worked hard to be taken seriously as an actress, and struggled under the pressure of fame. That gap became the central idea of my site. The homepage opens with the icon everyone knows, then moves to a section called "Behind the Icon" and a box called "Beyond the Image." The four interior pages follow her story from her personal life, to her career, to her public image and, finally, to her legacy.
+        </p>
+
+        <p>
+            I had a lot of creative freedom at the start of the project. My creative director set the colour palette and some small design details, and I built the rest of the site around them. I treated those choices as fixed rules and turned the colours into CSS variables, so the same deep red, cream and beige appear consistently on every page. Everything else, including the page structure, the layouts and the features, was mine to decide. Throughout the project my creative director gave me good feedback, usually small, specific tweaks. Whenever I had questions about a note, they answered respectfully and clearly, which helped me understand the intention behind each change instead of just following instructions. Because my styles were organised in one shared stylesheet, I could usually make each change in one place and see it update across the whole site.
+        </p>
+
+        <p>
+            The visual design aims for the feel of classic 1950s Hollywood while staying clean and easy to read. The deep red recalls red lipstick and vintage movie posters, and the creams and beiges add warmth. I used Georgia, a serif font, with large italic headings to give the site an editorial, film-magazine feel. I also turned every photo black and white with CSS, which gives images from different sources one consistent, timeless look. The homepage opens with her name in huge red type, while her portrait fades in softly from the right. Below that, a two-column layout pairs her story and a timeline of her life with cards linking to each topic page. The interior pages share one template, with the article on the left and a sticky "On This Page" sidebar on the right. A red navigation bar with dropdown menus stays at the top of the screen, so any page is always one click away.        </p>
+
+        <p>
+            I built the site in stages. First, I organised my research into four topics and set up a clear folder structure, with separate folders for CSS, JavaScript, images and pages. Next, I wrote the HTML, building the homepage first, then one interior page that I used as a template for the other three. I used semantic tags such as main, section, article and aside, and added alt text to every image to make the site more accessible. The header, navigation and footer appear on every page, so I moved them into one shared JavaScript file instead of copying the same code six times. I then styled the site with CSS, using Flexbox and Grid for the layouts. I also added media queries, so the site adapts to tablets and phones by stacking columns, resizing text and moving the hero photo above the text on small screens. Finally, I added the search bar, made my creative director's tweaks and tested every page by resizing the browser window. I wrote all of my code in VS Code and previewed it in the browser.
+        </p>
+
+        <p>
+            I used AI as a guide and coding partner throughout the project. JavaScript was the least familiar part of the work for me, so AI helped me write the search bar and the shared JavaScript file that controls the header, footer and dropdown menus on every page. AI was also helpful whenever I was confused about how to complete a next step, or was struggling with a design decision. It explained my options so I could choose a direction and make the change myself. Near the end of the project, I used AI to review my CSS. Over time, my stylesheet had collected duplicate rules, because I often added new versions of a rule instead of editing the old one. During that review, I also learned that a leftover rule at the bottom of the file had been overriding my phone layout. AI also helped me understand why my hero photo and article photos kept changing size and cropping as the window got wider, and how to fix it. One thing I learned is that AI works best when I describe a problem clearly. When it misunderstood what I wanted, I had to explain the problem again and check every change in the browser myself.
+        </p>
+
+        <p>
+            The biggest challenges were keeping my CSS organized and getting the photos to behave consistently at different screen sizes. Solving them taught me how the cascade works, why a fixed size behaves differently from a percentage, and why it helps to keep related rules together. I'm proud that the final site has a clear concept, a consistent look across all six pages, a layout that works on desktop, tablet and phone, and code that is clean enough for me to explain line by line.        </p>
+
+        <p>
+            I also acted as a creative director on this project. In that role, I mostly wanted to see what my designer would produce first, then give critique where it was needed. Being on both sides showed me how valuable it is to give a designer room to explore, and to make feedback specific and respectful. This is the same approach my own creative director took with me. 
+        </p>
+
+    </main>
+
+    <footer>
+        Marilyn Monroe Microsite &middot; Designer &amp; Developer Summary
+    </footer>
+
+</body>
+</html>
